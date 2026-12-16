@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Hisham Muhaneed | Python Developer & IT Leader</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500;600&family=Tajawal:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">HM</div>
+            <div class="loader-spinner"></div>
+            <p data-i18n="loader">Loading Creative Tech Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Background Ambient Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Header & Navigation Bar -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-badge">HM</span>
+                <span class="logo-text">Hisham Muhaneed</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
+                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> <span data-i18n="nav_about">About</span></a></li>
+                    <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> <span data-i18n="nav_skills">Skills</span></a></li>
+                    <li><a href="#projects" class="nav-link"><i class="fa-solid fa-diagram-project"></i> <span data-i18n="nav_projects">Projects</span></a></li>
+                    <li><a href="#certificates" class="nav-link"><i class="fa-solid fa-award"></i> <span data-i18n="nav_certificates">Certificates</span></a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> <span data-i18n="nav_contact">Contact</span></a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">EN</button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="container hero-container">
+                <div class="hero-content" data-aos="fade-right">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> <span data-i18n="hero_badge">Hello, I'm</span>
+                    </div>
+                    <h1 class="hero-title">Hisham <span class="gradient-text">Muhaneed</span></h1>
+                    <div class="hero-subtitle-wrapper">
+                        <span class="hero-subtitle" data-i18n="hero_sub1">Python Developer</span>
+                        <span class="separator">•</span>
+                        <span class="hero-subtitle highlight" data-i18n="hero_sub2">IT Management Leader</span>
+                    </div>
+                    <p class="hero-description" data-i18n="hero_desc">
+                        Passionate about technology, building innovative solutions, and leading teams towards a smarter future. Skilled in Python, AI, databases, and digital transformation.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span data-i18n="hero_btn1">View My Projects</span>
+                            <i class="fa-solid fa-arrow-right rtl-flip"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span data-i18n="hero_btn2">Contact Me</span>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/deedcod" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/hishamitone" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com/@hishammuhaneed" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://t.me/hisham21" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="https://wa.me/9647838294451" target="_blank" rel="noopener" aria-label="WhatsApp" class="wa-link"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" data-aos="fade-left">
+                    <div class="visual-glow"></div>
+                    <div class="avatar-card glass-panel">
+                        <div class="code-badge">&lt;/&gt;</div>
+                        <div class="avatar-wrapper">
+                            <div class="avatar-img-bg"></div>
+                            <img src="./image/1.jpg" alt="Creative Tech Developer Illustration" class="dev-illustration-img">
+                        </div>
+                        <div class="code-quote">
+                            <span class="quote-text" data-i18n="hero_quote">Code • Innovate • Lead</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Grid Section: Skills & Statistics -->
+        <section class="dashboard-section container">
+            <div class="dashboard-grid">
+                <!-- Skills Card -->
+                <div class="glass-card skills-card" id="skills" data-aos="fade-up">
+                    <div class="card-header">
+                        <div class="card-icon-title">
+                            <div class="icon-box blue"><i class="fa-solid fa-code"></i></div>
+                            <h2 data-i18n="skills_title">My Skills</h2>
+                        </div>
+                        <span class="badge-tag" data-i18n="skills_badge">Expertise</span>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fa-brands fa-python" style="color: #3776AB;"></i></div>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fa-solid fa-file-code" style="color: #00599C;"></i></div>
+                            <span>C++</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fa-solid fa-database" style="color: #4479A1;"></i></div>
+                            <span>SQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fa-brands fa-js" style="color: #F7DF1E;"></i></div>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fa-brands fa-php" style="color: #777BB4;"></i></div>
+                            <span>PHP</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fa-brands fa-react" style="color: #61DAFB;"></i></div>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><i class="fa-solid fa-server" style="color: #00758F;"></i></div>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistics Card -->
+                <div class="glass-card stats-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-icon blue"><i class="fa-solid fa-diagram-project"></i></div>
+                            <div class="stat-number" data-target="10">10+</div>
+                            <div class="stat-label" data-i18n="stat_projects">Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon orange"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="stat-number" data-target="2">2+</div>
+                            <div class="stat-label" data-i18n="stat_years">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon blue"><i class="fa-solid fa-users"></i></div>
+                            <div class="stat-number" data-target="15">15+</div>
+                            <div class="stat-label" data-i18n="stat_leadership">Team Leadership</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon orange"><i class="fa-solid fa-trophy"></i></div>
+                            <div class="stat-number" data-target="20">100%</div>
+                            <div class="stat-label" data-i18n="stat_ach">Achievements</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="projects-section container" id="projects">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-title-wrapper">
+                    <div class="icon-box blue"><i class="fa-solid fa-layer-group"></i></div>
+                    <h2 data-i18n="proj_title">Featured Projects</h2>
+                </div>
+                <a href="#projects" class="explore-all" id="exploreAllBtn"><span data-i18n="proj_explore">Explore All Projects</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+            </div>
+
+            <div class="project-filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Projects</button>
+                <button class="filter-btn" data-filter="ai" data-i18n="filter_ai">AI &amp; Python</button>
+                <button class="filter-btn" data-filter="web" data-i18n="filter_web">Web Apps</button>
+                <button class="filter-btn" data-filter="business" data-i18n="filter_business">Business</button>
+                <button class="filter-btn" data-filter="community" data-i18n="filter_community">Community &amp; Clubs</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- P1: Fire Detection
+                <div class="project-card glass-card" data-category="ai" data-aos="fade-up">
+                    <div class="project-img-wrapper">
+                        <img src="image/1.jpg" alt="Fire Detection using AI" loading="lazy" class="project-thumb contain-image">
+                        <div class="project-badge ai" data-i18n="p1_badge">AI / Python</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p1_title">Fire Detection using AI</h3>
+                        <p data-i18n="p1_desc">CNN + LSTM Hybrid Model for real-time fire and hazard detection.</p>
+                        <div class="project-tags"><span>Python</span><span>CNN+LSTM</span></div>
+                        <div class="project-footer">
+                            <a href="https://github.com/deedcod" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- P2: Hall Booking
+                <div class="project-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-img-wrapper">
+                        <img src="image/2.jpg" alt="Hall Booking Platform" loading="lazy" class="project-thumb">
+                        <div class="project-badge web" data-i18n="p2_badge">Full Stack</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p2_title">Hall Booking Platform</h3>
+                        <p data-i18n="p2_desc">Modern electronic booking system for event venues and scheduling.</p>
+                        <div class="project-tags"><span>HTML/CSS</span><span>PHP</span><span>MySQL</span></div>
+                        <div class="project-footer">
+                            <a href="https://formclub.ct.ws/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- P3: StreamVibe -->
+                <div class="project-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-img-wrapper">
+                        <img src="image/streamvibe.jpg" alt="StreamVibe" loading="lazy" class="project-thumb">
+                        <div class="project-badge web" data-i18n="p3_badge">React App</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p3_title">StreamVibe</h3>
+                        <p data-i18n="p3_desc">Modern video streaming and media discovery web platform.</p>
+                        <div class="project-tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div>
+                        <div class="project-footer">
+                            <a href="https://hisham21.tailea503e.ts.net/streamvibe/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P4: Future Students Club -->
+                <div class="project-card glass-card" data-category="community" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-img-wrapper">
+                        <img src="image/ftsc.jpg" alt="Future Students Club" loading="lazy" class="project-thumb">
+                        <div class="project-badge community" data-i18n="p4_badge">Leadership</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p4_title">Future Students Club</h3>
+                        <p data-i18n="p4_desc">Student community platform for tech workshops, learning, and collaboration.</p>
+                        <div class="project-tags"><span>Community</span><span>Workshops</span></div>
+                        <div class="project-footer">
+                            <a href="https://hisham21.tailea503e.ts.net/ftsc/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P5: Dream Media -->
+                <div class="project-card glass-card" data-category="business" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-img-wrapper">
+                        <img src="image/Dream-Media.jpg" alt="Dream Media" loading="lazy" class="project-thumb">
+                        <div class="project-badge biz" data-i18n="p5_badge">Media &amp; Marketing</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p5_title">Dream Media</h3>
+                        <p data-i18n="p5_desc">Marketing &amp; media solutions platform for brands and businesses.</p>
+                        <div class="project-tags"><span>HTML</span><span>JavaScript</span></div>
+                        <div class="project-footer">
+                            <a href="https://deedcod.github.io/Dream-Media/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P6: Mostafa Muwafaq -->
+                <div class="project-card glass-card" data-category="business" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-img-wrapper">
+                        <img src="image/Mostafa_Muwafaq.jpg" alt="Mostafa Muwafaq Portfolio" loading="lazy" class="project-thumb">
+                        <div class="project-badge biz" data-i18n="p6_badge">Portfolio</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p6_title">Mostafa Muwafaq</h3>
+                        <p data-i18n="p6_desc">Business trainer personal portfolio and professional showcase.</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="project-footer">
+                            <a href="https://deedcod.github.io/Mostafa_Muwafaq/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P7: Dream Media Company -->
+                <div class="project-card glass-card" data-category="business" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-img-wrapper">
+                        <img src="image/Dream-Media-company.jpg" alt="Dream Media Company" loading="lazy" class="project-thumb">
+                        <div class="project-badge biz" data-i18n="p7_badge">Corporate</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p7_title">Dream Media Company</h3>
+                        <p data-i18n="p7_desc">Company website with services and portfolio for a media agency.</p>
+                        <div class="project-tags"><span>HTML</span><span>PHP</span><span>MySQL</span></div>
+                        <div class="project-footer">
+                            <a href="https://deedcod.github.io/Dream-Media-company/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P8: FTSC Bio Link -->
+                <div class="project-card glass-card" data-category="community" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-img-wrapper">
+                        <img src="image/FTSC Bio Link.jpg" alt="Future Students Club" loading="lazy" class="project-thumb">
+                        <div class="project-badge community" data-i18n="p8_badge">Bio Link</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p8_title">Future Students Club</h3>
+                        <p data-i18n="p8_desc">Personal bio link page for the Future Technology Students Club.</p>
+                        <div class="project-tags"><span>HTML</span><span>JavaScript</span></div>
+                        <div class="project-footer">
+                            <a href="https://deedcod.github.io/FTSC/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P9: Workshop Registration
+                <div class="project-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-img-wrapper">
+                        <img src="image/Workshop Registration.jpg" alt="Workshop Registration" loading="lazy" class="project-thumb">
+                        <div class="project-badge web" data-i18n="p9_badge">Event System</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p9_title">Workshop Registration</h3>
+                        <p data-i18n="p9_desc">Online event registration and management system for workshops.</p>
+                        <div class="project-tags"><span>HTML</span><span>PHP</span><span>MySQL</span></div>
+                        <div class="project-footer">
+                            <a href="https://formclub.ct.ws/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- P10: Code Academy -->
+                <div class="project-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-img-wrapper">
+                        <img src="image/code-academy.jpg" alt="Code Academy" loading="lazy" class="project-thumb">
+                        <div class="project-badge web" data-i18n="p10_badge">E-Learning</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p10_title">Code Academy</h3>
+                        <p data-i18n="p10_desc">Programming education platform for learning and practicing code.</p>
+                        <div class="project-tags"><span>JavaScript</span><span>Node.js</span></div>
+                        <div class="project-footer">
+                            <a href="https://hisham21.tailea503e.ts.net/code-academy/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P11: LapStation -->
+                <div class="project-card glass-card" data-category="business" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-img-wrapper">
+                        <img src="image/lapstation.jpg" alt="LapStation" loading="lazy" class="project-thumb">
+                        <div class="project-badge biz" data-i18n="p11_badge">Tech Store</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p11_title">LapStation</h3>
+                        <p data-i18n="p11_desc">Laptop store and tech services e-commerce platform.</p>
+                        <div class="project-tags"><span>HTML</span><span>PHP</span><span>MySQL</span></div>
+                        <div class="project-footer">
+                            <a href="https://hisham21.tailea503e.ts.net/lapstation/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P12: Golden Galaxy -->
+                <div class="project-card glass-card" data-category="business" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-img-wrapper">
+                        <img src="image/Golden_Galaxy.jpg" alt="Golden Galaxy" loading="lazy" class="project-thumb">
+                        <div class="project-badge biz" data-i18n="p12_badge">Business</div>
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="p12_title">Golden Galaxy</h3>
+                        <p data-i18n="p12_desc">Business solutions and digital services platform.</p>
+                        <div class="project-tags"><span>HTML</span><span>JavaScript</span></div>
+                        <div class="project-footer">
+                            <a href="https://hisham21.tailea503e.ts.net/Golden_Galaxy/" target="_blank" rel="noopener" class="btn-link"><span data-i18n="view_proj">View Project</span> <i class="fa-solid fa-arrow-right rtl-flip"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me & Achievements Section -->
+        <section class="about-section container" id="about">
+            <div class="about-grid">
+                <div class="glass-card about-card" data-aos="fade-right">
+                    <div class="card-header">
+                        <div class="card-icon-title">
+                            <div class="icon-box blue"><i class="fa-solid fa-user"></i></div>
+                            <h2 data-i18n="about_title">About Me</h2>
+                        </div>
+                    </div>
+                    <p class="about-text" data-i18n="about_p1">
+                        I'm Hisham Muhaneed, an Information Technology Management graduate (Administrative Technical College), with a strong interest in programming, AI, databases, and building impactful digital solutions.
+                    </p>
+                    <p class="about-text" data-i18n="about_p2">
+                        Passionate about developing tech projects, organizing educational workshops, and contributing to building a tech community that helps students level up their skills.
+                    </p>
+                    <div class="about-footer">
+                        <a href="#contact" class="btn btn-primary">
+                            <span data-i18n="learn_more">Learn More</span>
+                            <i class="fa-solid fa-arrow-right rtl-flip"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card achievements-card" id="certificates" data-aos="fade-left">
+                    <div class="card-header">
+                        <div class="card-icon-title">
+                            <div class="icon-box orange"><i class="fa-solid fa-trophy"></i></div>
+                            <h2 data-i18n="ach_title">My Achievements</h2>
+                        </div>
+                        <span class="badge-tag orange" data-i18n="ach_badge">Verified</span>
+                    </div>
+                    <ul class="achievements-list">
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="ach1">Founder of Future Technology Students Club</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="ach2">Workshops &amp; Training Organizer (Technical College)</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="ach3">Google Developer Student Clubs (GDSC) Member &amp; Contributor</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="ach4">CS50 Harvard Computer Science Certificate (Mega Academy)</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="ach5">Machine Learning &amp; Python Programming Certifications</span>
+                        </li>
+                    </ul>
+                    <div class="achievement-badge-visual">
+                        <div class="medal-glow"></div>
+                        <i class="fa-solid fa-award medal-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section container" id="contact">
+            <div class="glass-card contact-card" data-aos="fade-up">
+                <div class="contact-header">
+                    <div class="card-icon-title">
+                        <div class="icon-box blue"><i class="fa-solid fa-envelope"></i></div>
+                        <h2 data-i18n="contact_title">Get In Touch</h2>
+                    </div>
+                    <p class="contact-subtitle" data-i18n="contact_sub">Let's work together! Feel free to reach out for collaborations or inquiries.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-col">
+                        <div class="contact-item">
+                            <div class="icon-box blue small"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="label" data-i18n="contact_email">Email</span>
+                                <a href="mailto:hisham2004it@gmail.com">hisham2004it@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box blue small"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span class="label" data-i18n="contact_phone">Phone</span>
+                                <a href="tel:+9647838294451">+964 7838294451</a>
+                            </div>
+                        </div>
+                        <div class="contact-socials">
+                            <a href="mailto:hisham2004it@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                            <a href="https://www.linkedin.com/in/hishamitone" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com/deedcod" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://t.me/hisham21" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="https://wa.me/9647838294451" target="_blank" rel="noopener" aria-label="WhatsApp" class="wa-link"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Full Name" data-i18n-ph="form_name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email Address" data-i18n-ph="form_email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" data-i18n-ph="form_subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Your Message..." data-i18n-ph="form_msg" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span data-i18n="send_msg">Send Message</span>
+                            <i class="fa-solid fa-paper-plane rtl-flip"></i>
+                        </button>
+                        <div id="formFeedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-badge">HM</span>
+                    <span class="logo-text">Hisham Muhaneed</span>
+                </a>
+                <p data-i18n="footer_sub">Python Developer &amp; IT Management Leader</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_quick">Quick Links</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#about" data-i18n="nav_about">About</a></li>
+                    <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+                    <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4 data-i18n="footer_connect">Connect</h4>
+                <div class="social-icons">
+                    <a href="https://github.com/deedcod" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/hishamitone" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://youtube.com/@hishammuhaneed" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://t.me/hisham21" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="https://wa.me/9647838294451" target="_blank" rel="noopener" class="wa-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_copyright">&copy; 2026 Hisham Muhaneed. All rights reserved. Built with Creative Tech Style.</p>
+            <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
